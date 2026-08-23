@@ -1,0 +1,17 @@
+sv xpm -i "../../../../../../../../AMDDesignTools/2025.2.1/Vivado/data/rsb/busdef" \
+"C:/AMDDesignTools/2025.2.1/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv" \
+
+verilog blk_mem_gen_v8_4_12 -i "../../../../../../../../AMDDesignTools/2025.2.1/Vivado/data/rsb/busdef" \
+"../../ipstatic/simulation/blk_mem_gen_v8_4.v" \
+
+verilog xil_defaultlib -i "../../../../../../../../AMDDesignTools/2025.2.1/Vivado/data/rsb/busdef" \
+"../../../drawingpad_tera.gen/sources_1/ip/blk_mem_gen_1/sim/blk_mem_gen_1.v" \
+"../../../drawingpad_tera.gen/sources_1/ip/blk_mem_gen_0/sim/blk_mem_gen_0.v" \
+"../../../drawingpad_tera.srcs/sources_1/new/button_code.v" \
+"../../../drawingpad_tera.srcs/sources_1/new/vga_logic.v" \
+"../../../drawingpad_tera.srcs/sim_1/new/tb.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

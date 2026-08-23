@@ -1,0 +1,296 @@
+
+*** Running vivado
+    with args -log vga_logic.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source vga_logic.tcl
+
+
+
+****** Vivado v2025.2.1 (64-bit)
+  **** SW Build 6403652 on Thu Mar 19 19:48:24 GMT 2026
+  **** IP Build 6403511 on Thu Mar 19 12:41:45 MDT 2026
+  **** SharedData Build 6403650 on Thu Mar 19 14:02:13 MDT 2026
+  **** Start of session at: Tue Jun 23 10:56:13 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source vga_logic.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental {C:/Users/karth/Desktop/iit bhu basic projects/drawingpad_tera/drawingpad_tera.srcs/utils_1/imports/synth_1/vga_logic.dcp}
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/karth/Desktop/iit bhu basic projects/drawingpad_tera/drawingpad_tera.srcs/utils_1/imports/synth_1/vga_logic.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top vga_logic -part xc7a100tcsg324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a100t'
+INFO: [Device 21-403] Loading part xc7a100tcsg324-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 16828
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1324.215 ; gain = 543.379
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'vga_logic' [C:/Users/karth/Desktop/iit bhu basic projects/drawingpad_tera/drawingpad_tera.srcs/sources_1/new/vga_logic.v:23]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_0' [C:/Users/karth/Desktop/iit bhu basic projects/drawingpad_tera/drawingpad_tera.runs/synth_1/.Xil/Vivado-26600-hpdevarakonda/realtime/blk_mem_gen_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_0' (0#1) [C:/Users/karth/Desktop/iit bhu basic projects/drawingpad_tera/drawingpad_tera.runs/synth_1/.Xil/Vivado-26600-hpdevarakonda/realtime/blk_mem_gen_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'blk_mem_gen_1' [C:/Users/karth/Desktop/iit bhu basic projects/drawingpad_tera/drawingpad_tera.runs/synth_1/.Xil/Vivado-26600-hpdevarakonda/realtime/blk_mem_gen_1_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'blk_mem_gen_1' (0#1) [C:/Users/karth/Desktop/iit bhu basic projects/drawingpad_tera/drawingpad_tera.runs/synth_1/.Xil/Vivado-26600-hpdevarakonda/realtime/blk_mem_gen_1_stub.v:6]
+WARNING: [Synth 8-689] width (9) of port connection 'addra' does not match port width (8) of module 'blk_mem_gen_1' [C:/Users/karth/Desktop/iit bhu basic projects/drawingpad_tera/drawingpad_tera.srcs/sources_1/new/vga_logic.v:65]
+INFO: [Synth 8-6157] synthesizing module 'button_code' [C:/Users/karth/Desktop/iit bhu basic projects/drawingpad_tera/drawingpad_tera.srcs/sources_1/new/button_code.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'button_code' (0#1) [C:/Users/karth/Desktop/iit bhu basic projects/drawingpad_tera/drawingpad_tera.srcs/sources_1/new/button_code.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'vga_logic' (0#1) [C:/Users/karth/Desktop/iit bhu basic projects/drawingpad_tera/drawingpad_tera.srcs/sources_1/new/vga_logic.v:23]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1447.668 ; gain = 666.832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1447.668 ; gain = 666.832
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1447.668 ; gain = 666.832
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1447.668 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/karth/Desktop/iit bhu basic projects/drawingpad_tera/drawingpad_tera.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'display'
+Finished Parsing XDC File [c:/Users/karth/Desktop/iit bhu basic projects/drawingpad_tera/drawingpad_tera.gen/sources_1/ip/blk_mem_gen_0/blk_mem_gen_0/blk_mem_gen_0_in_context.xdc] for cell 'display'
+Parsing XDC File [c:/Users/karth/Desktop/iit bhu basic projects/drawingpad_tera/drawingpad_tera.gen/sources_1/ip/blk_mem_gen_1/blk_mem_gen_1/blk_mem_gen_1_in_context.xdc] for cell 'cursor'
+Finished Parsing XDC File [c:/Users/karth/Desktop/iit bhu basic projects/drawingpad_tera/drawingpad_tera.gen/sources_1/ip/blk_mem_gen_1/blk_mem_gen_1/blk_mem_gen_1_in_context.xdc] for cell 'cursor'
+Parsing XDC File [C:/Users/karth/Desktop/iit bhu basic projects/drawingpad_tera/drawingpad_tera.srcs/constrs_1/new/conn.xdc]
+Finished Parsing XDC File [C:/Users/karth/Desktop/iit bhu basic projects/drawingpad_tera/drawingpad_tera.srcs/constrs_1/new/conn.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/karth/Desktop/iit bhu basic projects/drawingpad_tera/drawingpad_tera.srcs/constrs_1/new/conn.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/vga_logic_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/vga_logic_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1520.977 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1520.977 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 1520.977 ; gain = 740.141
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a100tcsg324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 1520.977 ; gain = 740.141
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 1520.977 ; gain = 740.141
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:27 ; elapsed = 00:00:29 . Memory (MB): peak = 1520.977 ; gain = 740.141
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   33 Bit       Adders := 2     
+	   2 Input   32 Bit       Adders := 6     
+	   2 Input   22 Bit       Adders := 4     
+	   2 Input   10 Bit       Adders := 4     
+	   3 Input    9 Bit       Adders := 1     
++---Registers : 
+	               32 Bit    Registers := 3     
+	               22 Bit    Registers := 4     
+	               19 Bit    Registers := 2     
+	               12 Bit    Registers := 2     
+	               10 Bit    Registers := 4     
+	                8 Bit    Registers := 3     
+	                4 Bit    Registers := 3     
+	                1 Bit    Registers := 11    
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 2     
+	   2 Input   19 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 3     
+	   2 Input    1 Bit        Muxes := 3     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 240 (col length:80)
+BRAMs: 270 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3936] Found unconnected internal register 'w_addr_reg' and it is trimmed from '9' to '8' bits. [C:/Users/karth/Desktop/iit bhu basic projects/drawingpad_tera/drawingpad_tera.srcs/sources_1/new/vga_logic.v:65]
+DSP Report: Generating DSP extra0, operation Mode is: C'+A2*(B:0x280).
+DSP Report: register v_value_reg is absorbed into DSP extra0.
+DSP Report: register h_value_reg is absorbed into DSP extra0.
+DSP Report: operator extra0 is absorbed into DSP extra0.
+DSP Report: operator extra1 is absorbed into DSP extra0.
+DSP Report: Generating DSP r_addr0, operation Mode is: C'+A2*(B:0x280).
+DSP Report: register vc_reg is absorbed into DSP r_addr0.
+DSP Report: register hc_reg is absorbed into DSP r_addr0.
+DSP Report: operator r_addr0 is absorbed into DSP r_addr0.
+DSP Report: operator r_addr1 is absorbed into DSP r_addr0.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:34 ; elapsed = 00:00:37 . Memory (MB): peak = 1520.977 ; gain = 740.141
+---------------------------------------------------------------------------------
+ Sort Area is  extra0_2 : 0 0 : 415 415 : Used 1 time 0
+ Sort Area is  r_addr0_0 : 0 0 : 135 135 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++------------+-----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping     | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+-----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|vga_logic   | C'+A2*(B:0x280) | 19     | 11     | 19     | -      | 19     | 1    | 0    | 1    | -    | -     | 0    | 0    | 
+|vga_logic   | C'+A2*(B:0x280) | 10     | 10     | 10     | -      | 19     | 1    | 0    | 1    | -    | -     | 0    | 0    | 
++------------+-----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:50 ; elapsed = 00:00:54 . Memory (MB): peak = 1680.906 ; gain = 900.070
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:50 ; elapsed = 00:00:54 . Memory (MB): peak = 1681.715 ; gain = 900.879
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:50 ; elapsed = 00:00:55 . Memory (MB): peak = 1710.324 ; gain = 929.488
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:59 ; elapsed = 00:01:05 . Memory (MB): peak = 1939.223 ; gain = 1158.387
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:59 ; elapsed = 00:01:05 . Memory (MB): peak = 1939.223 ; gain = 1158.387
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:59 ; elapsed = 00:01:05 . Memory (MB): peak = 1939.223 ; gain = 1158.387
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:59 ; elapsed = 00:01:05 . Memory (MB): peak = 1939.223 ; gain = 1158.387
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:59 ; elapsed = 00:01:05 . Memory (MB): peak = 1939.223 ; gain = 1158.387
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:59 ; elapsed = 00:01:05 . Memory (MB): peak = 1939.223 ; gain = 1158.387
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|vga_logic   | C'+A'*B     | 30     | 10     | 48     | -      | 19     | 1    | 0    | 1    | -    | -     | 0    | 0    | 
+|vga_logic   | C'+A'*B     | 10     | 10     | 10     | -      | 19     | 1    | 0    | 1    | -    | -     | 0    | 0    | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |blk_mem_gen_0 |         1|
+|2     |blk_mem_gen_1 |         1|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+------------+------+
+|      |Cell        |Count |
++------+------------+------+
+|1     |blk_mem_gen |     2|
+|3     |BUFG        |     2|
+|4     |CARRY4      |    99|
+|5     |DSP48E1     |     2|
+|6     |LUT1        |   113|
+|7     |LUT2        |    63|
+|8     |LUT3        |    29|
+|9     |LUT4        |    64|
+|10    |LUT5        |    78|
+|11    |LUT6        |    49|
+|12    |FDRE        |   276|
+|13    |FDSE        |     1|
+|14    |IBUF        |    19|
+|15    |OBUF        |    14|
++------+------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:59 ; elapsed = 00:01:05 . Memory (MB): peak = 1939.223 ; gain = 1158.387
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:47 ; elapsed = 00:01:04 . Memory (MB): peak = 1939.223 ; gain = 1085.078
+Synthesis Optimization Complete : Time (s): cpu = 00:01:00 ; elapsed = 00:01:05 . Memory (MB): peak = 1939.223 ; gain = 1158.387
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.013 . Memory (MB): peak = 1942.535 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 101 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1946.055 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: d634012a
+INFO: [Common 17-83] Releasing license: Synthesis
+29 Infos, 2 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+INFO: [Common 17-600] The following parameters have non-default value.
+tcl.statsThreshold
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 1946.055 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/karth/Desktop/iit bhu basic projects/drawingpad_tera/drawingpad_tera.runs/synth_1/vga_logic.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file vga_logic_utilization_synth.rpt -pb vga_logic_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Jun 23 10:57:39 2026...

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000000 ms"></ZoomStartTime>
+      <ZoomEndTime time="12.460000001 ms"></ZoomEndTime>
+      <Cursor1Time time="0.000120000 ms"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="133"></NameColumnWidth>
+      <ValueColumnWidth column_width="72"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="27" />
+   <wvobject fp_name="/tb/r" type="logic">
+      <obj_property name="ElementShortName">r</obj_property>
+      <obj_property name="ObjectShortName">r</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/d" type="logic">
+      <obj_property name="ElementShortName">d</obj_property>
+      <obj_property name="ObjectShortName">d</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/l" type="logic">
+      <obj_property name="ElementShortName">l</obj_property>
+      <obj_property name="ObjectShortName">l</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/u" type="logic">
+      <obj_property name="ElementShortName">u</obj_property>
+      <obj_property name="ObjectShortName">u</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/on" type="logic">
+      <obj_property name="ElementShortName">on</obj_property>
+      <obj_property name="ObjectShortName">on</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/hsync" type="logic">
+      <obj_property name="ElementShortName">hsync</obj_property>
+      <obj_property name="ObjectShortName">hsync</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/vsync" type="logic">
+      <obj_property name="ElementShortName">vsync</obj_property>
+      <obj_property name="ObjectShortName">vsync</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/red" type="array">
+      <obj_property name="ElementShortName">red[3:0]</obj_property>
+      <obj_property name="ObjectShortName">red[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/green" type="array">
+      <obj_property name="ElementShortName">green[3:0]</obj_property>
+      <obj_property name="ObjectShortName">green[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/blue" type="array">
+      <obj_property name="ElementShortName">blue[3:0]</obj_property>
+      <obj_property name="ObjectShortName">blue[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/color" type="array">
+      <obj_property name="ElementShortName">color[11:0]</obj_property>
+      <obj_property name="ObjectShortName">color[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/duru/r_addr" type="array">
+      <obj_property name="ElementShortName">r_addr[18:0]</obj_property>
+      <obj_property name="ObjectShortName">r_addr[18:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/duru/w_addr" type="array">
+      <obj_property name="ElementShortName">w_addr[18:0]</obj_property>
+      <obj_property name="ObjectShortName">w_addr[18:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/duru/in1" type="array">
+      <obj_property name="ElementShortName">in1[95:0]</obj_property>
+      <obj_property name="ObjectShortName">in1[95:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/duru/in2" type="array">
+      <obj_property name="ElementShortName">in2[11:0]</obj_property>
+      <obj_property name="ObjectShortName">in2[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/duru/clk_50" type="logic">
+      <obj_property name="ElementShortName">clk_50</obj_property>
+      <obj_property name="ObjectShortName">clk_50</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/duru/clk_25" type="logic">
+      <obj_property name="ElementShortName">clk_25</obj_property>
+      <obj_property name="ObjectShortName">clk_25</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/duru/tred" type="array">
+      <obj_property name="ElementShortName">tred[7:0]</obj_property>
+      <obj_property name="ObjectShortName">tred[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/duru/tgreen" type="array">
+      <obj_property name="ElementShortName">tgreen[7:0]</obj_property>
+      <obj_property name="ObjectShortName">tgreen[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/duru/tblue" type="array">
+      <obj_property name="ElementShortName">tblue[7:0]</obj_property>
+      <obj_property name="ObjectShortName">tblue[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/duru/vblankon" type="logic">
+      <obj_property name="ElementShortName">vblankon</obj_property>
+      <obj_property name="ObjectShortName">vblankon</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/duru/vreset" type="logic">
+      <obj_property name="ElementShortName">vreset</obj_property>
+      <obj_property name="ObjectShortName">vreset</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/duru/blank" type="logic">
+      <obj_property name="ElementShortName">blank</obj_property>
+      <obj_property name="ObjectShortName">blank</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/duru/hc" type="array">
+      <obj_property name="ElementShortName">hc[9:0]</obj_property>
+      <obj_property name="ObjectShortName">hc[9:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb/duru/vc" type="array">
+      <obj_property name="ElementShortName">vc[9:0]</obj_property>
+      <obj_property name="ObjectShortName">vc[9:0]</obj_property>
+   </wvobject>
+</wave_config>

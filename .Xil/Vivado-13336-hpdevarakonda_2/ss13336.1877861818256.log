@@ -1,0 +1,3 @@
+C  0x00007ffd18d24fc8srcscan starts
+srcscan: Caught exception in shared_memory linking
+srcscan exits with return value -1
